@@ -1,0 +1,7 @@
+{
+  "name": "UGI Chatbot",
+  "description": "An intelligent chatbot for UGI, providing 24/7 support for students. Features include multi-language support, personalized responses, integration with college data, and escalation to human staff for complex queries.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
